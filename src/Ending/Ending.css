@@ -1,0 +1,27 @@
+.hero {
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+    height: auto;
+    position: relative;
+    bottom: 450px;
+    left: 170px;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid black;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+.some-stuff {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-self: center;
+    gap: 20px;
+}
+
+.Home, .Code {
+    width: 30px;
+    height: 30px;
+    position: relative;
+    top: 7px;
+}

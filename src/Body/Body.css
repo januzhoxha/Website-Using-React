@@ -1,0 +1,104 @@
+.body {
+    display: flex;
+    flex-direction: row;
+    width: auto;
+    height: auto;
+}
+
+.body-left {
+    width: 10%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.ul,
+li {
+    display: flex;
+    flex-direction: row;
+    list-style: none;
+    align-items: center;
+    margin-left: -40px;
+    gap: 2px;
+    margin-top: 20px;
+}
+
+.Dash,
+.Sales,
+.Cat,
+.Cus,
+.Com {
+    width: 30px;
+    height: 30px;
+}
+
+.body-upper ul {
+    display: flex;
+    flex-direction: row;
+    width: auto;
+    height: auto;
+    margin-left: 100px;
+    gap: 100px;
+    justify-content: center;
+}
+
+.body-upper ul li {
+    display: flex;
+    flex-direction: column;
+    height: 50%;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid black;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+
+
+.Stocks,
+.Carts,
+.Reds,
+.People {
+    width: 60px;
+    height: 60px;
+}
+
+.Reds--information {
+    display: flex;
+    flex-direction: column;
+}
+
+.Reds--information1, .Reds--information2, .Reds--information3 {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    border-top: 2px solid black;
+}
+
+.Reds-photo1, .Reds-photo2, .Red-photo3 {
+    width: 40px;
+    height: 40px;
+}
+
+.Green-information {
+    display: flex;
+    flex-direction: column;
+}
+
+.Green-information1, .Green-information2, .Green-information3, .Green-information3, .Green-information4, .Green-information5, .Green-information6, .Green-information7, .Green-information8, .Green-information9 {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    border-top: 2px solid black;
+}
+.M, .J, .P {
+    width: 40px;
+    height: 40px;
+    justify-content: center;
+}
+
+.Move {
+    margin-left: 275px;
+}
